@@ -15,7 +15,7 @@ import os
 # Final parts: recipient, impossible sender, and the escalating message.
 RECIPIENT = "Mom"
 SENDER = "the Christmas leftovers"
-MESSAGE = "Day four. We have formed a government and elected the turkey. Send gravy."
+MESSAGE = "Day four. Government formed. Turkey elected. Sprouts banned. Send more gravy."
 
 MAX_CHARS = 120
 
